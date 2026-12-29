@@ -1,0 +1,121 @@
+{
+  "confusion": [
+    [
+      200,
+      0
+    ],
+    [
+      1,
+      199
+    ]
+  ],
+  "accuracy": 0.9975,
+  "frozen": {
+    "n": 100,
+    "picked": 30,
+    "success": 30,
+    "by_shift": [
+      20,
+      10,
+      0
+    ],
+    "median_mm": 13.675,
+    "p95_mm": 30.16,
+    "max_torque_Nm": 0.286
+  },
+  "feedback": {
+    "n": 100,
+    "picked": 100,
+    "success": 100,
+    "by_shift": [
+      20,
+      20,
+      60
+    ],
+    "median_mm": 0.583,
+    "p95_mm": 0.597,
+    "max_torque_Nm": 0.286
+  },
+  "demo": [
+    {
+      "p": 0.0037212085298239206,
+      "choice": 0,
+      "pick": true,
+      "success": true,
+      "pick_error_mm": 0.579,
+      "peak_nm": 0.286,
+      "truth": 0,
+      "displacement_mm": 21.59
+    },
+    {
+      "p": 0.012596643528314385,
+      "choice": 0,
+      "pick": true,
+      "success": true,
+      "pick_error_mm": 0.545,
+      "peak_nm": 0.286,
+      "truth": 0,
+      "displacement_mm": 21.99
+    },
+    {
+      "p": 0.9606605591606908,
+      "choice": 1,
+      "pick": true,
+      "success": true,
+      "pick_error_mm": 0.587,
+      "peak_nm": 0.2,
+      "truth": 1,
+      "displacement_mm": 22.9
+    },
+    {
+      "p": 0.01253493923228517,
+      "choice": 0,
+      "pick": true,
+      "success": true,
+      "pick_error_mm": 0.591,
+      "peak_nm": 0.286,
+      "truth": 0,
+      "displacement_mm": 18.07
+    },
+    {
+      "p": 0.99991079519243,
+      "choice": 1,
+      "pick": true,
+      "success": true,
+      "pick_error_mm": 0.598,
+      "peak_nm": 0.2,
+      "truth": 1,
+      "displacement_mm": 27.28
+    },
+    {
+      "p": 0.004851213360366445,
+      "choice": 0,
+      "pick": true,
+      "success": true,
+      "pick_error_mm": 0.551,
+      "peak_nm": 0.286,
+      "truth": 0,
+      "displacement_mm": 13.74
+    },
+    {
+      "p": 0.9999396354147728,
+      "choice": 1,
+      "pick": true,
+      "success": true,
+      "pick_error_mm": 0.589,
+      "peak_nm": 0.2,
+      "truth": 1,
+      "displacement_mm": 15.72
+    },
+    {
+      "p": 0.9659690043582068,
+      "choice": 1,
+      "pick": true,
+      "success": true,
+      "pick_error_mm": 0.567,
+      "peak_nm": 0.2,
+      "truth": 1,
+      "displacement_mm": 24.01
+    }
+  ]
+}
